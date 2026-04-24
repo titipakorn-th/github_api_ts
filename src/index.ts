@@ -1,1 +1,1 @@
-export * from "./copilot"
+export * from "./copilot.js";
